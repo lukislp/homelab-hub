@@ -3,7 +3,7 @@
 // (1) never throw, whatever shape it gets, (2) accept every document that satisfies the schema
 // and (3) reject every single-field corruption of such a document.
 import { describe, expect, it } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { validateData } from "../../server/app.mjs";
 
 const slug = fc.stringMatching(/^[a-z0-9-]{1,40}$/);
